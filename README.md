@@ -10,6 +10,9 @@ I built Android debugging tools at Expedia, contributed [SSH session history](ht
 - [Aura](https://github.com/Aarush-Dubey/aura) — an on-device Gemma tutor. I worked on multilingual lessons, voice, and accessibility.
 - [LatentGoalOps](https://github.com/AvichalDwivedi2205/LatenGoalOps) — seven OpenEnv tasks that test how agents infer hidden goals and adapt when they change.
 - [Cue](https://github.com/AvichalDwivedi2205/cue-b2c) — turns customer bug reports into tested fixes for human review.
+- [Aperture](https://github.com/AvichalDwivedi2205/aperture) — runs live voice interviews and helps recruiters shortlist applicants against a rubric.
+- [Creatiii](https://github.com/AvichalDwivedi2205/Creatiii) — a workspace for organizing source material on a canvas, chatting with it, and researching across the web.
+- [LatchGrid](https://latchgrid.in) — a hosted canvas for turning notes, media, and research into scripts and images.
 
 ## Stack
 

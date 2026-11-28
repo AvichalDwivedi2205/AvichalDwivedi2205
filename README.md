@@ -16,7 +16,15 @@ I built Android debugging tools at Expedia, contributed [SSH session history](ht
 
 ## Stack
 
-Python · TypeScript · PyTorch · Next.js · Convex · PostgreSQL
+- **Languages** — Python · TypeScript · JavaScript · C++ · Kotlin · Rust · Swift
+- **Web & mobile** — React · Next.js · Vite · Motion · React Flow · React Native · Android · iOS · CoreAudio
+- **Backend & data** — FastAPI · Node.js · Bun · Hono · GraphQL · WebSockets · Convex · PostgreSQL · SQLite · real-time sync
+- **Cloud & integrations** — AWS · Google Cloud Run · Vercel · Docker · WorkOS · OAuth · Vault · Slack, GitHub, and Crustdata APIs · production deployment
+- **ML training & evaluation** — PyTorch · Hugging Face Transformers · supervised fine-tuning (SFT) · post-training · reinforcement learning · deep Q-learning · OpenEnv · model evaluation · W&B · Optuna · time-series feature engineering · classification · recommendations
+- **Agents & retrieval** — LangGraph (Python and JS) · MCP · WebMCP · Fetch.ai · multi-agent systems · model and tool routing · RAG · embeddings · semantic search · knowledge graphs · workflow automation
+- **Inference & media** — OpenAI · Gemini · Claude · Gemma · LiteRT-LM · on-device inference · image generation · LiveKit · speech-to-text · text-to-speech · turn detection
+- **Systems & testing** — Chrome DevTools Protocol (CDP) · SSH session discovery and recovery · Solana programs · unit, end-to-end, and property-based testing · CI
+- **Product design** — interactive prototyping · illustration · interface design
 
 ## Reach me
 
